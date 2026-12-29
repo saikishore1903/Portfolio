@@ -1,0 +1,16 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:#0a0c1b;--card:#14172c;--text:#f1f2fb;--mute:#a3a7c4;--line:#272b48;--a:#6c63f5}
+.light{--bg:#f6f7fd;--card:#fff;--text:#111329;--mute:#535775;--line:#dfe1f0}
+body{background:var(--bg);color:var(--text);font-family:Inter,sans-serif}
+h1,h2,h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800}
+h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.1}h2{font-size:1.5rem;margin:3rem 0 1rem}
+p,li{color:var(--mute);line-height:1.7}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.25rem;transition:.25s}
+a.card:hover,button.card:hover,.lift:hover{transform:translateY(-4px);border-color:var(--a)}
+.grid3{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.btn{display:inline-block;border:1px solid var(--a);border-radius:10px;padding:.7rem 1.3rem;font-weight:500}
+.fill{background:var(--a);color:#fff}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:.25rem .8rem;margin:.2rem;font-size:.85rem}
+.dots{background-image:radial-gradient(var(--line) 1.5px,transparent 1.5px);background-size:18px 18px}
+.float{position:absolute;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--card) 80%,transparent)}
+input,textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.8rem;color:var(--text)}
